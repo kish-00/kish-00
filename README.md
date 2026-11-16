@@ -13,7 +13,7 @@ I build things that work — from AI-powered tools and automation workflows to f
 
 ### 🛠️ What I Work With
 
-**Languages** — Python, JavaScript, TypeScript, Java, Solidity
+**Languages** — Python, JavaScript, TypeScript, Java, Solidity, Rust
 **Backend** — FastAPI, Node.js, Django, Spring Boot, REST APIs, PostgreSQL
 **Frontend** — React, React Native, Vue.js, Material UI, Tailwind CSS
 **AI/ML** — LangChain, HuggingFace, OpenAI, FAISS, LLM RAG pipelines
@@ -28,8 +28,6 @@ I build things that work — from AI-powered tools and automation workflows to f
 | Project | Stack | Description |
 |---------|-------|-------------|
 | [**AI-PDF-Assistant**](https://github.com/kish-00/ai-pdf-assistant) | FastAPI, React, LangChain, HF, Docker | Upload PDFs, ask questions in plain English. RAG pipeline with vector search and source citations. |
-| [**Founder's Dashboard**](https://github.com/kish-00/founders-dashboard) | React, TypeScript, FastAPI, PostgreSQL | Executive dashboard tracking sales pipeline, tasks, and revenue with interactive charts. |
-| [**Founder Inbox Cleaner**](https://github.com/kish-00/founder-inbox-cleaner) | n8n, Gmail API, OpenAI | Auto-classifies emails by priority and archives low-priority messages. |
 | [**Graph Theory Visualizer**](https://github.com/kish-00/graph-theory_visualizer) | TypeScript, Canvas | Open-source tool visualizing BFS, DFS, Kruskal, Dijkstra in real-time. |
 
 👉 **[Full Portfolio →](https://iankportfolio.netlify.app)**
