@@ -88,18 +88,12 @@ I build end-to-end software — from retrieval-augmented AI apps and workflow au
 
 ---
 
-## 📊 GitHub at a glance
+## 💡 What I bring
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=kish-00&show_icons=true&theme=tokyonight&hide_border=true&title_color=4DA2E4&icon_color=FFD21E&text_color=c9d1d9" alt="GitHub stats for kish-00" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kish-00&layout=compact&theme=tokyonight&hide_border=true&title_color=4DA2E4&text_color=c9d1d9" alt="Most used languages for kish-00" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kish-00&theme=tokyonight&hide_border=true&stroke=4DA2E4&currStreakNum=FFD21E&sideNums=FFD21E" alt="GitHub contribution streak for kish-00" />
-
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=kish-00&repo=ai-pdf-assistant&theme=tokyonight&hide_border=true&title_color=4DA2E4&icon_color=FFD21E&text_color=c9d1d9" alt="Pinned AI-PDF-Assistant repository" />
-
-</div>
+- **End-to-end ownership** — from API and data pipeline to a polished UI and a working deployment.
+- **Practical AI** — RAG systems with real retrieval and source citations, not just demo screenshots.
+- **Security mindset** — smart-contract auditing and careful review baked into how I build.
+- **Clear communication** — documented repos, live demos, and writing that makes the work easy to evaluate.
 
 ---
 
