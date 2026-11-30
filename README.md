@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Kinuthia Wachira (Kish)
+# 👋 Hi, I'm Kinuthia Wachira
 
 **Full-Stack Engineer · AI/ML Builder · Web3 Security**
 
