@@ -4,7 +4,7 @@
 
 **Full-Stack Engineer · AI/ML Builder · Web3 Security**
 
-I build AI-powered web apps, automation workflows, and secure smart contracts.
+I build web apps, automation workflows, and secure smart contracts.
 
 [Portfolio](https://iankportfolio.netlify.app) · [GitHub](https://github.com/kish-00) · [X](https://twitter.com/kinuthiawachira) · [Email](mailto:iankinuthia00@gmail.com)
 
