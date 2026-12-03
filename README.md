@@ -22,6 +22,14 @@ Python · TypeScript · JavaScript · Java · Solidity · Rust · FastAPI · Nod
 - **[Graph Theory Visualizer](https://kish-00.github.io/graph-theory_visualizer/)** — Watch BFS, DFS, Kruskal and Dijkstra run in real time.
 - **[Portfolio](https://iankportfolio.netlify.app)** — Projects, resume, and contact.
 
+### 🆕 Recently active
+
+- **[MetaStrip](https://github.com/kish-00/metastrip)** — Inspect and safely strip hidden metadata from images, audio, video, documents and archives — entirely in your browser. [Live demo](https://kish-00.github.io/metastrip/)
+- **[Underwater Vessel Noise Write-up](https://github.com/kish-00/underwater-vessel-noise-writeup)** — Reproducible code, audit and results for attributing vessel passages in hydrophone band-energy data.
+- **[JokeTellingBot](https://github.com/kish-00/JokeTellingBot)** — Browser-based joke bot with speech synthesis and offline support. [Live demo](https://kish-00.github.io/JokeTellingBot/)
+- **[StudySlot](https://github.com/kish-00/StudySlot)** — Mobile-first exam-prep planner with a local greedy study-block scheduler.
+- **[Memecoins: Pump or Dump](https://github.com/kish-00/memecoins-pump-or-dump)** — Kaggle code-competition notebook for the memecoin PnL challenge.
+
 ---
 
-Currently building: RAG tooling, Web3 security research, and open-source developer tools.
+Currently building: privacy-first browser tools, reproducible ML research, and Web3 security tooling.
