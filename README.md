@@ -2,9 +2,9 @@
 
 # 👋 Hi, I'm Kinuthia Wachira
 
-**Full-Stack Engineer · AI/ML Builder · Web3 Security**
+**Full-Stack Engineer · AI/ML Builder**
 
-I build web apps, automation workflows, and secure smart contracts.
+I build web apps, automation workflows, and AI-powered tools.
 
 [Portfolio](https://iankportfolio.netlify.app) · [GitHub](https://github.com/kish-00) · [X](https://twitter.com/kinuthiawachira) · [Email](mailto:iankinuthia00@gmail.com)
 
@@ -14,18 +14,18 @@ I build web apps, automation workflows, and secure smart contracts.
 
 ### 🛠️ Stack
 
-Python · TypeScript · JavaScript · Java · Solidity · Rust · FastAPI · Node.js · Django · React · Vue · Tailwind · LangChain · OpenAI · FAISS · Docker · n8n · PostgreSQL
+Python · TypeScript · JavaScript · FastAPI · React · LangChain · Docker · PostgreSQL
 
 ### 🚀 Projects
 
 - **[MetaStrip](https://github.com/kish-00/metastrip)** — Inspect and safely strip hidden metadata from images, audio, video, documents and archives — entirely in your browser. [Live demo](https://kish-00.github.io/metastrip/)
 - **[AI-PDF-Assistant](https://github.com/kish-00/ai-pdf-assistant)** — Chat with PDFs using RAG and source citations. [Live demo](https://ai-pdf-assistant.netlify.app)
-- **[Graph Theory Visualizer](https://kish-00.github.io/graph-theory_visualizer/)** — Watch BFS, DFS, Kruskal and Dijkstra run in real time.
-- **[Portfolio](https://iankportfolio.netlify.app)** — Projects, resume, and contact.
 - **[Underwater Vessel Noise Write-up](https://github.com/kish-00/underwater-vessel-noise-writeup)** — Reproducible code, audit and results for attributing vessel passages in hydrophone band-energy data.
-- **[JokeTellingBot](https://github.com/kish-00/JokeTellingBot)** — Browser-based joke bot with speech synthesis and offline support. [Live demo](https://kish-00.github.io/JokeTellingBot/)
+- **[Graph Theory Visualizer](https://github.com/kish-00/graph-theory-visualizer)** — Watch BFS, DFS, Kruskal and Dijkstra run in real time. [Live demo](https://kish-00.github.io/graph-theory-visualizer/)
+- **[Portfolio](https://iankportfolio.netlify.app)** — Projects, resume, and contact.
+- **[Joke Telling Bot](https://github.com/kish-00/joke-telling-bot)** — Browser-based joke bot with speech synthesis and offline support. [Live demo](https://kish-00.github.io/joke-telling-bot/)
 - **[Memecoins: Pump or Dump](https://github.com/kish-00/memecoins-pump-or-dump)** — Kaggle code-competition notebook for the memecoin PnL challenge.
 
 ---
 
-Currently building: privacy-first browser tools and ML research.
+Currently building: privacy-first browser tools and reproducible ML research.
