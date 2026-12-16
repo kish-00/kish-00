@@ -6,7 +6,7 @@
 
 I build web apps, automation workflows, and AI-powered tools.
 
-[Portfolio](https://iankportfolio.netlify.app) · [GitHub](https://github.com/kish-00) · [X](https://twitter.com/kinuthiawachira) · [Email](mailto:iankinuthia00@gmail.com)
+[Portfolio](https://iankportfolio.netlify.app) · [GitHub](https://github.com/kish-00)  · [Email](mailto:iankinuthia00@gmail.com)
 
 </div>
 
