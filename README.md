@@ -25,7 +25,7 @@ Python · TypeScript · JavaScript · FastAPI · React · LangChain · Docker ·
 - **[Graph Theory Visualizer](https://github.com/kish-00/graph-theory-visualizer)** — Watch BFS, DFS, Kruskal and Dijkstra run in real time. [Live demo](https://kish-00.github.io/graph-theory-visualizer/)
 - **[Portfolio](https://iankportfolio.netlify.app)** — Projects, resume, and contact.
 - **[Joke Telling Bot](https://github.com/kish-00/joke-telling-bot)** — Browser-based joke bot with speech synthesis and offline support. [Live demo](https://kish-00.github.io/joke-telling-bot/)
-- **[Memecoins: Pump or Dump](https://github.com/kish-00/memecoins-pump-or-dump)** — Kaggle code-competition notebook for the memecoin PnL challenge.
+
 
 ---
 
